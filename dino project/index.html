@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dino Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <h1>Dino Run</h1>
+    <div class="score-board">
+      Score: <span id="score">0</span>
+    </div>
+
+    <div id="game-container">
+      <div id="dino"></div>
+      <div id="obstacle"></div>
+
+      <div id="game-over">
+        <p>Game Over</p>
+        <button id="restart-btn">Play Again</button>
+      </div>
+    </div>
+
+    <p class="hint">Press SPACE or ↑ to jump</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
